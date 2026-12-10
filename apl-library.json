@@ -3,7 +3,7 @@
  "package": "fitdecode",
  "version": "1.0.0",
  "title": "مكتبة fitdecode للغة APL",
- "description": "مكتبة fitdecode للغة APL. كلمات عربية للغة APL تلف حزمة fitdecode.",
+ "description": "تحليل ملفات FIT الرياضية بأسماء عربية: الأنواع والحقول المخصّصة.",
  "entry": "fitdecode_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
